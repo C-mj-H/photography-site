@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Ché's Photography Blog template page</title>
+        <meta charset="UTF-8">
+
+        <!-- SEO stuff FINISH ONCE DOMAIN BOUGHT -->
+        <meta name="description" content="A place of Ché Habib's photography.">
+        <meta content="" property="og:title">
+        <meta content="website" property="og:type">
+        <meta content="" property="og:img"> <!--for LOGO -->
+        <meta content="" property="og:url">
+
+        <!-- Link to .css -->
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+    <body>
+        <header>
+            <!-- name, logo, site title -->
+            <h1 id="title" >Habibti Photography</h1>
+            <h2>- Ché Habib</h2>
+
+            <!-- NAV tabs/links to other pages -->
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="">Miscellaneous, 2025</a></li>
+                    <li><a href="./Hoare-Hut.html">Hoare Hut, 2025</a></li>
+                    <li><a href="./KZN-trip.html">Road trip to KZN, 2026</a></li>
+                </ul>
+
+            </nav>
+
+            <!-- IDENTICAL ON EVERY PAGE -->
+        </header>
+        <main>
+            <!-- Introduction paragraph -->
+            
+            <!-- PICTURE TEMPLATE -->
+            <figure class="gallery-item">
+                <img src="" 
+                    alt="" 
+                    width="400" 
+                    height="300" 
+                    loading="lazy"
+                    onclick="document.getElementById('dialog-photo1').showModal()">
+                <figcaption>
+                    Description. Date. Camera used.
+                </figcaption>
+            </figure>
+
+            <dialog id="dialog-photo1">
+                <img src="" 
+                    alt="">
+            </dialog>
+
+        </main>
+        <footer>
+            <!-- Copywrite -->
+             <p>© 2026 Ché Habib. All rights reserved.</p>
+
+            <!-- "back to top" -->
+            <a href="#title">Back to top</a>
+        </footer>
+
+        <script src="./js/lightbox.js"></script>
+    </body>
+
+</html>

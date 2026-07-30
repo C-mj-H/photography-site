@@ -1,0 +1,166 @@
+/* ============================
+   OFFSET GALLERY
+   ============================ */
+.gallery-offset {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    padding: 20px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.offset-item {
+    width: 350px;
+}
+
+.offset-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    cursor: pointer;
+}
+
+.offset-item figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Individual offsets - each photo shifted a different amount left or right */
+.offset-item:nth-child(1) {
+    transform: translateX(-120px);
+}
+
+.offset-item:nth-child(2) {
+    transform: translateX(150px);
+}
+
+.offset-item:nth-child(3) {
+    transform: translateX(-60px);
+}
+
+.offset-item:nth-child(4) {
+    transform: translateX(90px);
+}
+
+.offset-item:nth-child(5) {
+    transform: translateX(-100px);
+}
+
+.offset-item:nth-child(6) {
+    transform: translateX(10px);
+}
+
+.offset-item:nth-child(7) {
+    transform: translateX(-150px);
+}
+
+.offset-item:nth-child(8) {
+    transform: translateX(100px);
+}
+
+.offset-item:nth-child(9) {
+    transform: translateX(-20px);
+}
+
+.offset-item:nth-child(10) {
+    transform: translateX(60px);
+}
+
+.offset-item:nth-child(11) {
+    transform: translateX(-150px);
+}
+
+.offset-item:nth-child(12) {
+    transform: translateX(110px);
+}
+
+/* ============================
+   LIGHTBOX (dialog)
+   ============================ */
+dialog {
+    padding: 0;
+    border: none;
+    background: transparent;
+    max-width: 90vw;
+    max-height: 90vh;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+}
+
+dialog[open] {
+    display: flex;
+}
+
+dialog img {
+    display: block;
+    max-width: 90vw;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+/* ============================
+   RESPONSIVENESS
+   ============================ */
+@media (max-width: 768px) {
+    .offset-item {
+        width: 250px;
+    }
+
+    .offset-item:nth-child(1) {
+        transform: translateX(-60px);
+    }
+
+    .offset-item:nth-child(2) {
+        transform: translateX(75px);
+    }
+
+    .offset-item:nth-child(3) {
+        transform: translateX(-30px);
+    }
+
+    .offset-item:nth-child(4) {
+        transform: translateX(45px);
+    }
+
+    .offset-item:nth-child(5) {
+        transform: translateX(-50px);
+    }
+
+    .offset-item:nth-child(6) {
+    transform: translateX(5px);
+    }
+
+    .offset-item:nth-child(7) {
+    transform: translateX(-75px);
+    }
+
+    .offset-item:nth-child(8) {
+    transform: translateX(50px);
+    }
+
+    .offset-item:nth-child(9) {
+    transform: translateX(-10px);
+    }
+
+    .offset-item:nth-child(10) {
+    transform: translateX(30px);
+    }
+
+    .offset-item:nth-child(11) {
+    transform: translateX(-75px);
+    }
+
+    .offset-item:nth-child(12) {
+    transform: translateX(55px);
+    }
+
+
+}

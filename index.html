@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Ché's Photography Blog</title>
+        <meta charset="UTF-8">
+
+        <!-- SEO stuff FINISH ONCE DOMAIN BOUGHT -->
+        <meta name="description" content="A place of Ché Habib's photography.">
+        <meta content="" property="og:title">
+        <meta content="website" property="og:type">
+        <meta content="" property="og:img"> <!--for LOGO -->
+        <meta content="" property="og:url">
+
+        <!-- Link to .css -->
+        <link rel="stylesheet" href="./css/gallery.css">
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+    <body>
+        <header>
+            
+            <!-- name, logo, site title -->
+            <h1 id="title" class="site-title" >Habibti Photography</h1>
+
+            <!-- NAV tabs/links to other pages -->
+            <nav>
+                
+                <a href="./index.html">Home</a>
+                <a href="./site-pages/Miscellaneous.html">Miscellaneous, 2025</a>
+                <a href="./site-pages/Hoare-Hut.html">Hoare Hut, 2025</a>
+                <a href="./site-pages/KZN-trip.html">Road trip to KZN, 2026</a>
+                <a href="./site-pages/Shenanigans.html">Shenanigans, 2026</a>
+                
+
+            </nav>
+
+            <!-- IDENTICAL ON EVERY PAGE -->
+        </header>
+        <main>
+            <div class="container">
+            
+            <!-- Introduction paragraph -->
+            <p>Hello, my name is Ché. I have gotten into photography as a hobby over the last few years and wanted an avenue to share my pictures. I have also been wanting to learn about website development. So I created this website. I am by no means a professional nor even any good. The pictures on this site are simply ones I like or ones that I remember enjoying taking. I hope you enjoy my digital photo album.</p>
+            <!-- How the site is structured -->
+            <p>The structure of this site is simple. Different tabs for different groupings of photos. Groupings are arbitrary. All photos have a small description, an estimate of the date it was taken and specifications of the camera used to take the picture. Click on the picture to see the full version. </p>
+
+            <!-- sliding graphic/collage of some of my favourites -->
+            <!-- 5 PICS? -->
+            <p>This page has some of my favourites.</p>
+            </div>
+
+            <div class="carousel">
+                <button class="carousel-btn carousel-prev">&lt;</button>
+                <div class="carousel-track">
+                    <!-- PICTURE 1 -->
+                    <figure class="carousel-slide">
+                        <img src="./images/KZN_trip/To_CPT/000032.JPG" 
+                            alt="Boats on the Knysna Lagoon, midday" 
+                            width="400" 
+                            height="300" 
+                            loading="lazy"
+                            onclick="document.getElementById('dialog-KZN-knysna-boats').showModal()">
+                        <figcaption>
+                            Boat on the Knysna Lagoon. | May 2026 | Practika TL100.
+                        </figcaption>
+                    </figure>
+                    <!-- PICTURE DONE -->
+
+                    <!-- PICTURE 2 -->
+                    <figure class="carousel-slide">
+                        <img src="./images/KZN_trip/To_CPT/000026.JPG" 
+                            alt="Clouds in the Free State, early morning" 
+                            width="400" 
+                            height="300" 
+                            loading="lazy"
+                            onclick="document.getElementById('dialog-KZN-freestate-clouds').showModal()">
+                        <figcaption>
+                            Morning clouds somewhere in the Free State. | May 2026 | Practika TL100.
+                        </figcaption>
+                    </figure>
+                    <!-- PICTURE DONE -->
+
+                    <!-- PICTURE 3 -->
+                    <figure class="carousel-slide">
+                        <img src="./images/Hoare_Hut/IMG_3235.JPG" 
+                            alt="Man covered in shawl holding a stick on a mountainside" 
+                            width="400" 
+                            height="300" 
+                            loading="lazy"
+                            onclick="document.getElementById('dialog-HoareHut_Damien').showModal()">
+                        <figcaption>
+                            Rare Mountain Man sighting (Damien Schutz). Waaihoek. | Late 2025 | Practika TL100.
+                        </figcaption>
+                    </figure>
+                    <!-- PICTURE DONE -->
+
+                    <!-- PICTURE 4 -->
+                    <figure class="carousel-slide">
+                        <img src="./images/KZN_trip/To_KZN/000012.JPG" 
+                            alt="View of a highway through rural Eastern Cape, South Africa" 
+                            width="400" 
+                            height="300" 
+                            loading="lazy"
+                            onclick="document.getElementById('dialog-KZN-easterncape-road').showModal()">
+                        <figcaption>
+                            Highway somewhere in the Eastern Cape. | April 2026 | Practika TL100.
+                        </figcaption>
+                    </figure>
+                    <!-- PICTURE DONE -->
+
+                    <!-- PICTURE 5 -->
+                    <figure class="carousel-slide">
+                        <img src="./images/Miscellaneous_2025/000032.JPG" 
+                            alt="View of mountains from Camps Bay, early morning" 
+                            width="400" 
+                            height="300" 
+                            loading="lazy"
+                            onclick="document.getElementById('dialog-2025-campsbay').showModal()">
+                        <figcaption>
+                            Early Morning view of mountains from Camps Bay. | January 2025 | Practika TL100.
+                        </figcaption>
+                    </figure>
+                    <!-- PICTURE DONE -->
+                </div>
+                <button class="carousel-btn carousel-next">&gt;</button>
+            </div>
+
+            <!-- PICTURE Diaglog pop-ups -->
+            <!-- PICTURE 1 -->
+            <dialog id="dialog-KZN-knysna-boats">
+                <img src="./images/KZN_trip/To_CPT/000032.JPG" 
+                    alt="Boats on the Knysna Lagoon, midday">
+            </dialog>
+
+            <!-- PICTURE 2 -->
+            <dialog id="dialog-KZN-freestate-clouds">
+                <img src="./images/KZN_trip/To_CPT/000026.JPG" 
+                    alt="Clouds in the Free State, early morning">
+            </dialog>
+
+            <!-- PICTURE 3 -->
+            <dialog id="dialog-HoareHut_Damien">
+                <img src="./images/Hoare_Hut/IMG_3235.JPG" 
+                    alt="Man covered in shawl holding a stick on a mountainside">
+            </dialog>
+
+            <!-- PICTURE 4 -->
+            <dialog id="dialog-KZN-easterncape-road">
+                <img src="./images/KZN_trip/To_KZN/000012.JPG" 
+                    alt="View of a highway through rural Eastern Cape, South Africa">
+            </dialog>
+
+            <!-- PICTURE 5 -->
+            <dialog id="dialog-2025-campsbay">
+                <img src="./images/Miscellaneous_2025/000032.JPG" 
+                    alt="View of mountains from Camps Bay, early morning">
+            </dialog>
+
+        </main>
+        <footer>
+            <!-- Copywrite -->
+             <p>© 2026 Ché Habib. All rights reserved.</p>
+
+            <!-- "back to top" -->
+            <a href="#title" class="back-to-top"> 
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="19" x2="12" y2="5"></line>
+                    <polyline points="5 12 12 5 19 12"></polyline>
+                </svg>
+            </a>
+        </footer>
+
+        <script src="./js/lightbox.js"></script>
+        <script src="./js/carousel.js"></script>
+    </body>
+
+</html>
