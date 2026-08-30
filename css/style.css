@@ -161,7 +161,7 @@ footer p{
     }
 
     nav a {
-        font-size: 18px;   /* slightly bigger than desktop's 16px, easier to tap/read */
+        font-size: 22px;   /* slightly bigger than desktop's 16px, easier to tap/read */
         padding: 10px 0;   /* a bit more vertical breathing room now that nav stacks */
     }
 }
