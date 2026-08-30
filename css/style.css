@@ -146,5 +146,21 @@ footer p{
     nav {
         flex-direction: column;  /* stack nav items vertically on small screens */
     }
-    /* other adjustments for mobile layout */
+
+    body {
+        font-size: 19px;   /* base text size — bumps up all text that inherits from body, like <p> */
+    }
+
+    .site-title {
+        font-size: 38px;   /* scaled down from 56px so it still fits on a phone screen */
+    }
+
+    .site-subtitle {
+        font-size: 22px;   /* scaled down from 30px */
+    }
+
+    nav a {
+        font-size: 18px;   /* slightly bigger than desktop's 16px, easier to tap/read */
+        padding: 10px 0;   /* a bit more vertical breathing room now that nav stacks */
+    }
 }
