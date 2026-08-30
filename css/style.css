@@ -12,6 +12,7 @@ body {
     color:black;                /* default text color */
     background-color:beige;     /* default page background */
     line-height:normal;          /* spacing between lines of text, affects readability */
+    font-size: 18px; 
 }
 
 p {
@@ -92,7 +93,7 @@ nav::after {
 }
 
 nav a {
-    font-size: 16px;
+    font-size: 22px;      /* was 16px — bigger on all formats now */
     padding: 0 30px;
     border-right: 1px solid gray;
     margin: 0;
