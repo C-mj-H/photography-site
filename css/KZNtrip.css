@@ -110,6 +110,10 @@ dialog::backdrop {
    RESPONSIVENESS
    ============================ */
 @media (max-width: 768px) {
+
+    body {
+        font-size: 19px;   /* base text size — bumps up all text that inherits from body, like <p> */
+    }
     .offset-item {
         width: 250px;
     }
