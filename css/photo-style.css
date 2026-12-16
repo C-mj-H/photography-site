@@ -1,0 +1,243 @@
+/* ============================
+   RESET / BASE DEFAULTS
+   ============================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   /* makes width/height calculations more predictable */
+}
+
+body {
+    font-family: "Lucida Console", "Courier New", monospace; /* sets default typeface for the whole site */
+    color:black;                /* default text color */
+    background-color:beige;     /* default page background */
+    line-height:normal;          /* spacing between lines of text, affects readability */
+    font-size: 18px; 
+}
+
+p {
+    text-align:left;
+    margin-bottom: 20px;   /* space below each paragraph, before the next one starts */
+    margin-top: 30px;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color:darkslategray;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+    z-index: 100;
+    transition: background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+    background-color: #555;
+}
+
+.site-selector {
+    /* position: fixed; */
+    top: 30px;
+    left: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: darkslategray;
+    text-decoration: none;
+    font-size: 16px;
+    z-index: 100;
+}
+
+/* the circle around the arrow */
+.site-selector svg {
+    box-sizing: border-box;
+    width: 40px;
+    height: 40px;
+    padding: 10px;              /* leaves a 20px arrow inside */
+    border-radius: 50%;
+    background-color: darkslategray;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.site-selector:hover svg {
+    background-color: #555;
+}
+/* ============================
+   TYPOGRAPHY
+   ============================ */
+h1, h2, h3 {
+    font-family: "Lucida Console", "Courier New", monospace;          /* often different from body text, e.g. a display font */
+    font-weight:normal;
+    letter-spacing:normal;       /* spacing between letters, common for headings */
+}
+
+a {
+    color:black;             /* a blue, signals "this is a link" - browser default is similar */
+    text-decoration: none;      /* removes the default underline for a cleaner look */
+}
+
+a:hover {
+    color: #004999;             /* a darker/different shade of the base color on hover */
+    text-decoration:none; /* adds underline back on hover as a feedback cue */
+}
+
+/* ============================
+   NAVIGATION (consistent across every page)
+   ============================ */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: transparent;
+    position: relative;
+    gap: 16px;
+}
+
+nav::before,
+nav::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, gray 20%, gray 80%, transparent);
+}
+
+nav::before {
+    top: 0;
+}
+
+nav::after {
+    bottom: 0;
+}
+
+nav a {
+    box-sizing: border-box;
+    width: 200px;       /* same width for every button */
+    height: 80px;       /* same height for every button */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    color: #222;
+    text-decoration: none;
+    background: rgba(160, 130, 90, 0.15);
+    border: 1px solid rgba(100, 100, 100, 0.5);
+    border-radius: 8px;
+    box-shadow: 0 4px 0 rgba(80, 80, 80, 0.4);
+    transition: transform 0.08s, box-shadow 0.08s;
+    padding: 0 10px;        /* space between text and button edges */
+    margin: 8px;            /* space around each button */
+    text-align: center;
+    line-height: 1.2;
+}
+
+nav a:last-child {
+    border-right: none;
+}
+
+/* ============================
+   LAYOUT CONTAINERS
+   ============================ */
+.container {
+    max-width:1600px;             /* caps content width on large screens */
+    margin: 0 auto;             /* centers the container horizontally */
+    padding: 0 40px;               /* inner spacing from container edges */
+}
+
+.title-bar {
+    position: relative;
+    margin: 30px 0 20px;
+}
+
+.title-bar .site-title {
+    margin: 0;          /* spacing now comes from .title-bar */
+}
+
+.title-bar .site-selector {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);   /* centres it on the title */
+}
+
+.site-title {
+    font-size:56px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 2px;
+    text-align: center;
+ 
+}
+
+.site-subtitle {
+    font-size:30px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 2px;
+    text-align: center;
+    margin: 30px 0 20px;
+}
+/* ============================
+   FOOTER (consistent across every page)
+   ============================ */
+footer {
+    text-align: center;
+    padding: 10px 40px;
+    font-size:small;
+}
+footer p{
+    text-align: center;
+    padding: 10px 40px;
+    font-size:small;
+}
+
+/* ============================
+   RESPONSIVENESS (applies sitewide)
+   ============================ */
+@media (max-width: 768px) {
+    nav {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);   /* three equal columns */
+        gap: 8px;
+        padding: 15px 10px;
+    }
+
+    nav a {
+        width: auto;        /* fill the column instead of 180px */
+        height: 50px; 
+        min-width: 0;
+        margin: 0;          /* the grid gap handles spacing */
+        padding: 0 4px;
+        font-size: 16px;    /* so labels fit on a phone */
+    }
+
+    body {
+        font-size: 16px;   /* base text size — bumps up all text that inherits from body, like <p> */
+    }
+
+    .site-title {
+        font-size: 38px;   /* scaled down from 56px so it still fits on a phone screen */
+    }
+
+    .site-subtitle {
+        font-size: 22px;   /* scaled down from 30px */
+    }
+
+    .title-bar .site-selector {
+        position: static;
+        transform: none;
+        justify-content: center;
+        margin-bottom: 12px;
+    }
+
+
+}

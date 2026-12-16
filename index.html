@@ -3,6 +3,7 @@
     <head>
         <title>Ché's Photography Blog</title>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
 
         <!-- SEO stuff FINISH ONCE DOMAIN BOUGHT -->
         <meta name="description" content="A place of Ché Habib's photography.">
@@ -17,144 +18,31 @@
     </head>
     <body>
         <header>
-            
+            <div class="title-bar">
             <!-- name, logo, site title -->
-            <h1 id="title" class="site-title" >Habibti Photography</h1>
+            <h1 id="title" class="site-title" >Where do you want to go?</h1>
 
-            <!-- NAV tabs/links to other pages -->
-            <nav>
-                
-                <a href="./index.html">Home</a>
-                <a href="./site-pages/Miscellaneous.html">Miscellaneous, 2025</a>
-                <a href="./site-pages/Hoare-Hut.html">Hoare Hut, 2025</a>
-                <a href="./site-pages/KZN-trip.html">Road trip to KZN, 2026</a>
-                <a href="./site-pages/Shenanigans.html">Shenanigans, 2026</a>
-                
-
-            </nav>
-
+            </div>
             <!-- IDENTICAL ON EVERY PAGE -->
         </header>
         <main>
-            <div class="container">
-            
-            <!-- Introduction paragraph -->
-            <p>Hello, my name is Ché. I have gotten into photography as a hobby over the last few years and wanted an avenue to share my pictures. I have also been wanting to learn about website development. So I created this website. I am by no means a professional nor even any good. The pictures on this site are simply ones I like or ones that I remember enjoying taking.</p>
-            <!-- How the site is structured -->
-            <p>The structure of this site is simple. Different tabs for different groupings of photos. Groupings are arbitrary. All photos have a small description, an estimate of the date it was taken and specifications of the camera used to take the picture.</p>
-            <p><strong>Click a photo to view it full size. Click anywhere on the black background to return to the gallery.</strong></p>
-
-            <!-- sliding graphic/collage of some of my favourites -->
-            <!-- 5 PICS? -->
-            <p>This page has some of my favourites.</p>
-            </div>
-
-            <div class="carousel">
-                <button class="carousel-btn carousel-prev">&lt;</button>
-                <div class="carousel-track">
-                    <!-- PICTURE 1 -->
-                    <figure class="carousel-slide">
-                        <img src="./images/KZN_trip/To_CPT/000032.JPG" 
-                            alt="Boats on the Knysna Lagoon, midday" 
-                            width="400" 
-                            height="300" 
-                            loading="lazy"
-                            onclick="document.getElementById('dialog-KZN-knysna-boats').showModal()">
-                        <figcaption>
-                            Boat on the Knysna Lagoon. | May 2026 | Practika TL100.
-                        </figcaption>
-                    </figure>
-                    <!-- PICTURE DONE -->
-
-                    <!-- PICTURE 2 -->
-                    <figure class="carousel-slide">
-                        <img src="./images/KZN_trip/To_CPT/000026.JPG" 
-                            alt="Clouds in the Free State, early morning" 
-                            width="400" 
-                            height="300" 
-                            loading="lazy"
-                            onclick="document.getElementById('dialog-KZN-freestate-clouds').showModal()">
-                        <figcaption>
-                            Morning clouds somewhere in the Free State. | May 2026 | Practika TL100.
-                        </figcaption>
-                    </figure>
-                    <!-- PICTURE DONE -->
-
-                    <!-- PICTURE 3 -->
-                    <figure class="carousel-slide">
-                        <img src="./images/Hoare_Hut/IMG_3235.JPG" 
-                            alt="Man covered in shawl holding a stick on a mountainside" 
-                            width="400" 
-                            height="300" 
-                            loading="lazy"
-                            onclick="document.getElementById('dialog-HoareHut_Damien').showModal()">
-                        <figcaption>
-                            Rare Mountain Man sighting (Damien Schutz). Waaihoek. | Late 2025 | Practika TL100.
-                        </figcaption>
-                    </figure>
-                    <!-- PICTURE DONE -->
-
-                    <!-- PICTURE 4 -->
-                    <figure class="carousel-slide">
-                        <img src="./images/KZN_trip/To_KZN/000012.JPG" 
-                            alt="View of a highway through rural Eastern Cape, South Africa" 
-                            width="400" 
-                            height="300" 
-                            loading="lazy"
-                            onclick="document.getElementById('dialog-KZN-easterncape-road').showModal()">
-                        <figcaption>
-                            Highway somewhere in the Eastern Cape. | April 2026 | Practika TL100.
-                        </figcaption>
-                    </figure>
-                    <!-- PICTURE DONE -->
-
-                    <!-- PICTURE 5 -->
-                    <figure class="carousel-slide">
-                        <img src="./images/Miscellaneous_2025/000032.JPG" 
-                            alt="View of mountains from Camps Bay, early morning" 
-                            width="400" 
-                            height="300" 
-                            loading="lazy"
-                            onclick="document.getElementById('dialog-2025-campsbay').showModal()">
-                        <figcaption>
-                            Early Morning view of mountains from Camps Bay. | January 2025 | Practika TL100.
-                        </figcaption>
-                    </figure>
-                    <!-- PICTURE DONE -->
+            <div class="cards">
+                <a href="./newsletter-pages/news-home.html">
+                <div class="card">
+                    <img src="./newsletters/title-cover.svg" alt="Two newsletter covers">
+                    <p class="title-news">The Rondebosch Post</p>
                 </div>
-                <button class="carousel-btn carousel-next">&gt;</button>
+                </a>
+                <a href="./site-pages/photography-home.html">
+                <div class="card">
+                    <img src="./images/title-cover.svg" alt="Collage of photos">
+                    <p class="title-photo"><a href="./site-pages/photography-home.html">Habibti Photography</p>
+                </div>
+                </a>
             </div>
 
-            <!-- PICTURE Diaglog pop-ups -->
-            <!-- PICTURE 1 -->
-            <dialog id="dialog-KZN-knysna-boats">
-                <img src="./images/KZN_trip/To_CPT/000032.JPG" 
-                    alt="Boats on the Knysna Lagoon, midday">
-            </dialog>
-
-            <!-- PICTURE 2 -->
-            <dialog id="dialog-KZN-freestate-clouds">
-                <img src="./images/KZN_trip/To_CPT/000026.JPG" 
-                    alt="Clouds in the Free State, early morning">
-            </dialog>
-
-            <!-- PICTURE 3 -->
-            <dialog id="dialog-HoareHut_Damien">
-                <img src="./images/Hoare_Hut/IMG_3235.JPG" 
-                    alt="Man covered in shawl holding a stick on a mountainside">
-            </dialog>
-
-            <!-- PICTURE 4 -->
-            <dialog id="dialog-KZN-easterncape-road">
-                <img src="./images/KZN_trip/To_KZN/000012.JPG" 
-                    alt="View of a highway through rural Eastern Cape, South Africa">
-            </dialog>
-
-            <!-- PICTURE 5 -->
-            <dialog id="dialog-2025-campsbay">
-                <img src="./images/Miscellaneous_2025/000032.JPG" 
-                    alt="View of mountains from Camps Bay, early morning">
-            </dialog>
+            
+           
 
         </main>
         <footer>
@@ -170,8 +58,7 @@
             </a>
         </footer>
 
-        <script src="./js/lightbox.js"></script>
-        <script src="./js/carousel.js"></script>
+       
     </body>
 
 </html>

@@ -10,7 +10,7 @@
 body {
     font-family: "Lucida Console", "Courier New", monospace; /* sets default typeface for the whole site */
     color:black;                /* default text color */
-    background-color:beige;     /* default page background */
+    background-color:gainsboro;     /* default page background */
     line-height:normal;          /* spacing between lines of text, affects readability */
     font-size: 18px; 
 }
@@ -62,45 +62,7 @@ a:hover {
     text-decoration:none; /* adds underline back on hover as a feedback cue */
 }
 
-/* ============================
-   NAVIGATION (consistent across every page)
-   ============================ */
-nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 15px 30px;
-    background-color: transparent;
-    position: relative;
-}
 
-nav::before,
-nav::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    height: 1px;
-    background: linear-gradient(to right, transparent, gray 20%, gray 80%, transparent);
-}
-
-nav::before {
-    top: 0;
-}
-
-nav::after {
-    bottom: 0;
-}
-
-nav a {
-    font-size: 22px;      /* was 16px — bigger on all formats now */
-    padding: 0 30px;
-    border-right: 1px solid gray;
-    margin: 0;
-}
-nav a:last-child {
-    border-right: none;
-}
 
 /* ============================
    LAYOUT CONTAINERS
@@ -111,17 +73,33 @@ nav a:last-child {
     padding: 0 40px;               /* inner spacing from container edges */
 }
 
+.title-bar {
+    position: relative;
+    margin: 30px 0 20px;
+}
+
+.title-bar .site-title {
+    margin: 0;          /* spacing now comes from .title-bar */
+}
+
+.title-bar .site-selector {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);   /* centres it on the title */
+}
+
 .site-title {
-    font-size:56px;
+    font-size:64px;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     letter-spacing: 2px;
     text-align: center;
-    margin: 30px 0 20px;
+ 
 }
 
 .site-subtitle {
     font-size:30px;
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family:Georgia, serif; 
     letter-spacing: 2px;
     text-align: center;
     margin: 30px 0 20px;
@@ -138,6 +116,71 @@ footer p{
     text-align: center;
     padding: 10px 40px;
     font-size:small;
+}
+
+/* ============================
+   CARDS
+   ============================ */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;        /* stacks on narrow screens */
+    gap: 30px;
+    padding: 30px 20px;
+}
+
+.card {
+    box-sizing: border-box;
+    width: 320px;
+    max-width: 100%;
+    padding: 20px;
+    text-align: center;
+    background: rgba(160, 130, 90, 0.15);
+    border: 1px solid rgba(120, 95, 60, 0.3);
+    border-radius: 16px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover,
+.card:focus-within {
+    transform: translateY(-8px);    /* the raise */
+    box-shadow: 0 12px 24px rgba(80, 60, 40, 0.25);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;      /* crops to fit without stretching */
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.card p {
+    margin: 16px 0 0;
+}
+
+.card a {
+    color: #4a3f2f;
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+.title-news {
+    font-family: 'Book Antiqua', 'Palatino Linotype', Palatino, serif;
+    font-weight: 900;
+    font-size: 28px;
+}
+
+.title-photo {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* text-transform: uppercase; */
+    letter-spacing: 3px;
+    font-size: 24px;
 }
 
 /* ============================
@@ -158,6 +201,13 @@ footer p{
 
     .site-subtitle {
         font-size: 22px;   /* scaled down from 30px */
+    }
+
+    .title-bar .site-selector {
+        position: static;
+        transform: none;
+        justify-content: center;
+        margin-bottom: 12px;
     }
 
 
